@@ -1,167 +1,121 @@
  <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=28&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=HUGO+LINO;SOFTWARE+ENGINEERING;BACKEND+%2F+CLOUD+%2F+DEVOPS;BUILDING+THE+FUTURE." />
+# Hugo Lino
 
-<br/>
+### Software Engineering Student | Backend Development | Cloud & DevOps
 
-<!-- SUBARU VICTORY ANIMATION -->
-<img src="./assets/subaru-victory.gif" width="280" alt="Subaru Natsuki Victory animation"/>
+Brazil 🇧🇷
 
-<br/>
+Building software, understanding systems and continuously improving my engineering skills.
 
-**`[ VICTORY! ]` — Welcome to my development environment.**
-
-```text
-┌─────────────────────────────────────────────────────────┐
-│                                                         │
-│  HUGO@GITHUB:~$ ./initialize.sh                         │
-│                                                         │
-│  [OK] Developer profile initialized                    │
-│  [OK] Java environment loaded                           │
-│  [OK] Go environment loaded                             │
-│  [OK] Python environment loaded                         │
-│  [OK] Cloud infrastructure initialized                  │
-│  [OK] AI systems detected                                │
-│                                                         │
-│  STATUS: READY TO BUILD                                 │
-│                                                         │
-└─────────────────────────────────────────────────────────┘
-```
-
-<br/>
-
-*Build. Learn. Fail. Improve. Repeat.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github)](https://github.com/SEU_USUARIO)
-[![Brazil](https://img.shields.io/badge/Brazil-009739?style=for-the-badge&logo=googleearth&logoColor=white)](https://github.com)
+[GitHub](https://github.com/SEU_USUARIO) · [Repositories](https://github.com/SEU_USUARIO?tab=repositories)
 
 </div>
 
 ---
 
-## `01. ABOUT ME`
+## About Me
 
-```python
-class HugoLino:
-    name = "Hugo Lino"
-    country = "Brazil 🇧🇷"
-    role = "Software Engineering Student"
+I'm a Brazilian software engineering enthusiast currently developing my skills in programming, backend development and infrastructure.
 
-    interests = [
-        "Backend Engineering",
-        "Cloud Computing",
-        "DevOps & Infrastructure",
-        "Artificial Intelligence",
-        "Distributed Systems",
-        "Cybersecurity"
-    ]
+My main interests include:
 
-    languages = ["Java", "Go", "Python"]
+- Backend development and software architecture.
+- Cloud computing and infrastructure.
+- DevOps, automation and CI/CD.
+- Artificial intelligence and machine learning.
+- Distributed systems and cybersecurity.
 
-    motto = "Never give up. Keep building."
-```
+I value strong fundamentals, clean code, problem-solving and understanding how systems work beyond the surface.
 
-I'm a Brazilian developer in progress passionate about software engineering and technology.
+My goal is to build reliable, scalable and maintainable software.
 
-I enjoy understanding how things work under the hood, designing backend systems, exploring infrastructure and building solutions through code.
-
-My goal is to become a versatile software engineer with strong foundations in programming, systems, cloud computing and artificial intelligence.
-
-## `02. TECH STACK`
-
-<div align="center">
+## Technologies & Tools
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,go,python,c&theme=dark" />
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 
-### Backend & Databases
+### Backend Development
 
-<img src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,postgres,mysql,redis&theme=dark" />
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
+![HTTP](https://img.shields.io/badge/HTTP-333333?style=flat-square&logo=protocols&logoColor=white)
+
+### Databases
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
 ### Cloud & DevOps
 
-<img src="https://skillicons.dev/icons?i=aws,docker,linux,bash,git,github&theme=dark" />
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-### AI & Development Tools
+### AI & Machine Learning
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,vscode,idea,postman&theme=dark" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 
-</div>
+### Development Environment
 
-## `03. CURRENT OBJECTIVES`
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
-```yaml
-currently_learning:
-  - Java
-  - Go
-  - Python
-  - Spring Boot
-  - SQL & PostgreSQL
+## Current Learning Path
 
-exploring:
-  - AWS
-  - Docker
-  - CI/CD
-  - Distributed Systems
-  - Machine Learning
-  - Software Architecture
+| Area | Focus |
+|---|---|
+| Programming | Java, Go and Python |
+| Backend | Spring Boot, REST APIs and HTTP |
+| Databases | SQL, PostgreSQL and MySQL |
+| Infrastructure | Linux, Docker and networking |
+| Cloud | AWS fundamentals |
+| DevOps | CI/CD and automation |
+| AI | Machine Learning fundamentals |
+| Engineering | Data structures, algorithms and architecture |
 
-long_term:
-  - Cloud Engineering
-  - DevOps Engineering
-  - AI Infrastructure
-  - Cybersecurity
-```
+## Projects
 
-## `04. FEATURED PROJECTS`
+I'm interested in developing practical projects that demonstrate software engineering concepts and solve real problems.
 
-| Project | Description | Technologies |
+| Project | Description | Focus |
 |---|---|---|
-| SpaceData | Space data exploration | Java, APIs |
-| ClimateData | Climate data analysis | Python, SQL |
-| GovData | Public data platform | Go, APIs |
+| SpaceData | Space-related data platform | APIs, Backend |
+| ClimateData | Climate data exploration | Python, Data |
+| GovData | Public data platform | APIs, Databases |
 
-*More engineering projects coming soon.*
+More projects and technical experiments will be published as development progresses.
 
-## `05. GITHUB STATISTICS`
+## GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=github_dark&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&theme=transparent" />
 
 <br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=github-dark-blue&hide_border=true"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&theme=github-compact&hide_border=true&area=true" />
 
 </div>
 
-## `06. CONTRIBUTION ACTIVITY`
+---
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&theme=github-compact&hide_border=true&area=true"/>
-
-</div>
-
-## `07. DEVELOPER PHILOSOPHY`
-
-```text
-> Understand the fundamentals.
-> Write code, not just prompts.
-> Build real projects.
-> Learn how systems work.
-> Never stop improving.
-```
-
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1200&color=58A6FF&center=true&width=600&lines=NEVER+GIVE+UP.;KEEP+BUILDING.;YOUR+NEXT+LEVEL+STARTS+HERE."/>
-
-**"The best way to understand a system is to build one."**
-
-<sub>HUGO LINO · BRAZIL 🇧🇷 · 2026</sub>
+**Always learning. Always building.**
 
 </div>
